@@ -1,0 +1,60 @@
+paper_claim	paper_lines	lean_declaration	scope_class	scope_notes
+Theorem A (stable potential automorphy)	25-31		NOT-FORMALIZED	Not formalized here: rests on automorphic and Galois comparison theory (potential automorphy, patching, local-global compatibility). Its explicit steps are the rows for Sections 2.2, 3, 4.2, 5.2, 5.3, 6 below.
+Theorem B (one tower)	33-37		NOT-FORMALIZED	Not formalized here (same reason as Theorem A). The field identity and the clean block of Section 5.3 are rows below.
+Theorem C (Ramanujan at every finite place)	41		NOT-FORMALIZED	The full statement is not formalized. Its Section 7.1 deduction at a spherical place is the row thmC_power_bound.
+Theorem D (completed products and joint Sato-Tate)	43-45		NOT-FORMALIZED	Not formalized here: L-functions of pairs and the Tauberian step. The class-law determination of Section 8.2 and the sign parity of the characters are rows below.
+Section 1.3, same-parity gaps: twist to a constant determinant label W	53	SymPowCM.sec1_3_same_parity_twist	PROVED	Integer statement with Clozel's relations as hypotheses on the labels; the existence of the algebraic Hecke character with these labels is not formalized.
+Section 1.3, conversely twisting changes each determinant label by an even integer	53	SymPowCM.sec1_3_twist_forces_parity	PROVED	Integer statement.
+Section 2.1, Clozel purity relations m_{c tau} = m_tau, h_tau + h_{c tau} + m_tau = w	67-71		NOT-FORMALIZED	Cited from [Clo, Lemma 4.9]; enters the Section 1.3 and 2.2 rows as hypotheses on the integers.
+Display (2.1) coefficient conjugation	77-81		NOT-FORMALIZED	Not formalized here: Galois representations and Chebotarev.
+Section 2.2, the shifts over the lifts of tau give 0,...,dn-1 once each	85-95	SymPowCM.sec2_2_tau_half	PROVED	Multiset of shift plus label of Sym^a at tau over the lifts (j,b), 0 <= j < d/m, 0 <= b < m.
+Section 2.2, the opposite embeddings supply the reflections in (N-1)/2	95	SymPowCM.sec2_2_reflection	PROVED	With Clozel's relations as hypotheses.
+Section 2.2, s has the full list 0,...,N-1 exactly once at each embedding	95	SymPowCM.sec2_2_full_list	PROVED	The weight bookkeeping; that these integers are the labelled Hodge-Tate weights of s is not formalized (p-adic Hodge theory).
+Section 2.2, example a = 2, d = 6, m = 3	99	SymPowCM.sec2_2_example	PROVED	Shifts 0,1,2,9,10,11 and the interval 0..17.
+Lemma 2.1 and display (2.2)	105-117		NOT-FORMALIZED	Not formalized here: crystalline deformation rings and potential diagonalizability.
+Section 3.1, square root of the residual character	127-133		NOT-FORMALIZED	Not formalized here: Brauer groups and class field theory.
+Section 3.2, the 2d conjugates are pairwise inequivalent (omega test)	139-147	SymPowCM.sec3_2_omega_translates	PROVED	The exponent function of omega on a regular orbit of a finite abelian group changes under every nontrivial translation; the reduction to inertia exponents is not formalized.
+Section 3.2, symmetric or alternating form on the induction of lambda	149	SymPowCM.sec3_2_induced_form	PROVED	2 x 2 matrix statement for the form with zero diagonal on the two cosets.
+Section 3.2, both parities give the same alternating sign	154	SymPowCM.sec3_2_alternating_sign	PROVED	The sign (-1)^a of Sym^a of the binary pairing is not formalized; the row is the sign bookkeeping.
+Section 3.3, residual images and irreducibility	160-164		NOT-FORMALIZED	Not formalized here: Dickson's classification and Galois images.
+Section 3.4, the twelfth power of a generator is not one (p > 13)	170	SymPowCM.sec3_4_twelfth_power	PROVED	In (ZMod p) units.
+Section 3.5, a nontrivial normal subgroup of S_h has order at least |A_h|	176	SymPowCM.sec3_5_normal_order	PROVED	Group statement for h >= 5; the Galois disjointness it serves is not formalized.
+Proposition 4.1	184-188		NOT-FORMALIZED	Not formalized here: automorphy lifting.
+Lemma 4.2, even number of copies of the regular action gives an even action	196-198	SymPowCM.lem4_2_even_copies	PROVED	Permutation sign statement; the geometric construction of Lemma 4.2 (Bertini, Moret-Bailly, Hilbert irreducibility) is not formalized.
+Lemma 4.2, for a quadratic extension a multiple of four roots is needed	198	SymPowCM.lem4_2_quadratic_copies	PROVED	Permutation sign statement.
+Section 4.2, Legendre curve: discriminant and c4	208	SymPowCM.sec4_2_legendre_invariants	PROVED	With Mathlib's WeierstrassCurve invariants.
+Section 4.2, discriminant of valuation two and c4 a unit	208	SymPowCM.sec4_2_legendre_valuations	PROVED	At an odd prime where lambda has valuation one.
+Section 4.2, the node at q is split because -1 is a square	208	SymPowCM.sec4_2_minus_one_square	PROVED	The square for q = 1 mod 4; the reduction type is not formalized.
+Section 4.2, the trace is zero by pairing x with -x	208	SymPowCM.sec4_2_trace_zero	PROVED	Affine point count z over F_z for lambda = -1, z = 3 mod 4; the Frobenius polynomial X^2 + z via the point count is not formalized.
+Section 4.2, [u(x), diag(1,-1)] = u(2x) on either root group	210	SymPowCM.sec4_2_commutator	PROVED	Matrix identities over any commutative ring.
+Sections 4.2-4.4, Dwork family, lifting and the weight-zero theorem	204-249		NOT-FORMALIZED	Not formalized here: automorphy lifting theorems.
+Proposition 5.1 and Section 5.1	255-275		NOT-FORMALIZED	Not formalized here: cyclic base change and descent.
+Section 5.2, the Sylow fixed field B has odd degree	279	SymPowCM.sec5_2_sylow_index_odd	PROVED	Index of a Sylow 2-subgroup of S_h is odd.
+Section 5.2, the normal closure of B is J (trivial core, h >= 5)	279	SymPowCM.sec5_2_sylow_core	PROVED	The core of a Sylow 2-subgroup of S_h is trivial for h >= 5.
+Section 5.2, solvable descent	279-285		NOT-FORMALIZED	Not formalized here: automorphic descent.
+Section 5.3, one of b+1 disjoint marker blocks is unramified	289	SymPowCM.sec5_3_clean_block	PROVED	Pigeonhole on finite sets.
+Section 5.3, J_j Y' = X J_j	293	SymPowCM.sec5_3_tower_cut	PROVED	Intermediate fields of a finite Galois extension, with Y Galois over the ground.
+Section 5.3, countable enumeration and the tower Omega	291		NOT-FORMALIZED	Not formalized here.
+Proposition 6.1	301		NOT-FORMALIZED	Not formalized here: automorphic representations. Enters thmC_power_bound as part of its hypothesis.
+Section 6.2, special-string lift: A T A^-1 = Q T and the reversed pairing	309-313	SymPowCM.sec6_2_string_relations	PROVED	Matrix relation A T = s^2 T A and the product of paired Frobenius entries; continuity and smoothness of the lift are not formalized.
+Lemma 6.2	319-337		NOT-FORMALIZED	Not formalized here: local deformation rings.
+Section 6.4, the global deformation problem	341-356		NOT-FORMALIZED	Not formalized here.
+Proposition 6.3	360		NOT-FORMALIZED	Not formalized here: patching.
+Lemma 6.4, [P_j : I] = prod (1 + Q + ... + Q^(i-1)) is congruent to j! and prime to p	366-370	SymPowCM.lem6_4_index_unit	PROVED	Arithmetic of the printed product for Q = 1 mod p and j < p.
+Lemma 6.4, the printed product as an index in GL_j(F_Q)	366-370	SymPowCM.lem6_4_index_formula	PROVED	Factorization of |GL_j(F_Q)|; the order of the upper triangular subgroup and the identification with [P_j : I] are not formalized.
+Lemma 6.4, the patched idempotent	371-385		NOT-FORMALIZED	Not formalized here: derived categories of patched complexes.
+Section 6.6, P_j-invariants exist exactly when j is at most the number of strings	404	SymPowCM.sec6_6_parabolic_criterion	PROVED	The intersection-matrix criterion; the finite Steinberg and Mackey steps are not formalized.
+Section 6.6, the Galois partition has at least as many parts	408	SymPowCM.sec6_6_dominance_parts	PROVED	Lists of positive parts with dominated partial sums and equal totals.
+Section 6.6, summing gives equality term by term	410	SymPowCM.sec6_6_saturation	PROVED	Finite sums.
+Section 7.1, determinant of Sym^a is the binary determinant to the power a(a+1)/2	416	SymPowCM.sec7_1_sym_det	PROVED	On the roots, in any commutative monoid.
+Section 7.1, both Satake roots have absolute value one	418-422	SymPowCM.thmC_power_bound	PROVED-GIVEN	PROVED GIVEN the roots and bounds supplied by Proposition 6.1 (not formalized), [Va, Theorem 1] and [JS, Part I, Corollary (2.5)], taken as the hypothesis hJS.
+Section 7.1, nonspherical places and the dihedral case	424		NOT-FORMALIZED	Not formalized here.
+Section 7.2, a generic unitary parameter with tempered support is that parameter	430	SymPowCM.sec7_2_tempered_recovery	PROVED	Strings with Weil types, lengths and centers; the center bound for generic unitary representations [TaU] enters as a hypothesis on the centers.
+Section 7.2, infinity types and cyclic towers	432		NOT-FORMALIZED	Not formalized here.
+Section 8.1, completed functional equations	438-452		NOT-FORMALIZED	Not formalized here: Rankin-Selberg L-functions.
+Section 8.2, a class law on U(2) is determined by its character integrals	460-462	SymPowCM.sec8_2_class_law_unique	PROVED	Swap-invariant finite measures on the eigenvalue torus; the Tauberian step producing the integrals is not formalized.
+Section 8.2, the joint law of two classes is determined by products of characters	460-462	SymPowCM.sec8_2_joint_class_law_unique	PROVED	Measures on two eigenvalue tori, swap-invariant in each.
+Section 8.2, the zero integrals on the special-unitary fibres	462	SymPowCM.sec8_2_sato_tate_moments	PROVED	Integral of the sum of cos((a-2i)theta) against (2/pi) sin^2 theta on [0, pi]; that this density is Haar measure on the classes of SU(2) (Weyl integration formula) is not formalized.
+Section 8.2, density of characters on the compact class space gives the class law	462	SymPowCM.sec8_2_class_law_convergence	PROVED	Weak convergence of swap-invariant probability measures on the eigenvalue torus from convergence of all character integrals, along any filter; the Tauberian step giving the limits is not formalized.
+Section 8.2, density of characters gives the joint law	462	SymPowCM.sec8_2_joint_class_law_convergence	PROVED	Same for two classes and products of characters.
+Section 1.3 and 8.2, odd powers supply the characters that even powers miss	55	SymPowCM.sec8_2_sign_parity	PROVED	tr Sym^a(-g) = (-1)^a tr Sym^a(g) on eigenvalues, with the determinant twist.
