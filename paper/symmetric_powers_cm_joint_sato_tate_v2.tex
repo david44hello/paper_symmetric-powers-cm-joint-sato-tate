@@ -24,13 +24,15 @@
 \subjclass[2020]{Primary 11F80, 11F70; Secondary 11R39, 11R45}
 \keywords{potential automorphy, symmetric power functoriality, CM fields, Ramanujan conjecture, Sato--Tate conjecture, automorphy lifting, Galois representations}
 
+\usepackage{xurl}
+\dimen\footins=9.2in
 \begin{document}
 
 \maketitle
 
 \begin{center}
 \vspace{-1.2\baselineskip}
-\footnotesize First version: December 17, 2026. This version: December 17, 2026.
+\footnotesize \href{https://doi.org/10.5281/zenodo.25322320}{December 17, 2026}\textsuperscript{\normalfont 1} \textperiodcentered{} \href{https://mathpreprints.org/YFOHV.PTOQF}{mathpreprints.org/YFOHV.PTOQF}
 \end{center}
 \vspace{0.5\baselineskip}
 
@@ -39,9 +41,17 @@ Let \(F\) be any CM number field. We prove potential automorphy of all symmetric
 
 For any finite list of forms and powers and any bound on the number of rational primes below relative ramification, one totally real field \(B\) of odd degree over the rationals suffices. The transfers exist over \(YB\) for every CM extension \(Y\) of \(F\) satisfying the bound, with no restriction on degree or Galois group, and persist up all further cyclic towers. A single tower of odd degrees with finite local degrees everywhere works eventually for every CM field, form and power.
 
-We prove joint Sato--Tate for projectively independent pairs in every Frobenius class of a finite Galois CM extension, allowing nonconstant determinants, and completed Rankin--Selberg functional equations for pairs of symmetric powers over the original field. The odd powers give a proof of the single-form Sato--Tate law including the mixed-parity case, beyond the parallel determinant-weight setting of Matsumoto's distribution remark. We give an independent proof of Matsumoto's theorem on the Ramanujan conjecture at every finite place. The construction uses two different involutions to pair the residual representations and the local crystalline components of a single induction. Key combinatorial, algebraic and analytic steps of the proofs are verified in Lean.\footnotemark
+We prove joint Sato--Tate for projectively independent pairs in every Frobenius class of a finite Galois CM extension, allowing nonconstant determinants, and completed Rankin--Selberg functional equations for pairs of symmetric powers over the original field. The odd powers give a proof of the single-form Sato--Tate law including the mixed-parity case, beyond the parallel determinant-weight setting of Matsumoto's distribution remark. We give an independent proof of Matsumoto's theorem on the Ramanujan conjecture at every finite place. The construction uses two different involutions to pair the residual representations and the local crystalline components of a single induction.\footnotemark[2]
 \end{abstract}
-\footnotetext{We verify in Lean 4 the tiling of the labelled weights in Section 2.2, the deduction of the Ramanujan bound at a spherical place from the bounds for all symmetric powers in Section 7.1 (taking those bounds, supplied by Proposition 6.1, \cite{Va} and \cite{JS}, as a hypothesis), the recovery of a tempered parameter from its Weil support in Section 7.2, the determination of laws on the classes of $\mathrm{U}(2)$ by their character integrals in Section 8.2, and smaller steps of Sections 1.3 and 3--6; the automorphy, descent and patching arguments behind Theorems A--D are not formalized. Checked with lake comparator using nanoda 0.4.32. Lean source: \url{https://github.com/david44hello/paper_symmetric-powers-cm-joint-sato-tate/tree/v1/lean}}
+{\renewcommand{\footnotesize}{\fontsize{6.1}{7.0}\selectfont}
+\footnotetext[1]{\raggedright Public chronology (UTC; \href{https://github.com/david44hello/paper_symmetric-powers-cm-joint-sato-tate/tree/main/timestamps}{timestamp proofs} on GitHub):
+\leftmargini=2\labelsep\begin{itemize}\raggedright
+\item \textbf{2026-12-17, 21:46 UTC} --- v1: \href{https://doi.org/10.5281/zenodo.25322320}{doi:10.5281/zenodo.25322320} (latest \href{https://doi.org/10.5281/zenodo.25322319}{25322319}) $\cdot$ \href{https://github.com/david44hello/paper_symmetric-powers-cm-joint-sato-tate/tree/v1}{GitHub v1} $\cdot$ \href{https://hexagonmath.org/2612.04112}{Hexagon 2612.04112}
+\item \textbf{2026-12-23, 14:35 UTC} --- v2: \href{https://doi.org/10.5281/zenodo.25568593}{doi:10.5281/zenodo.25568593} $\cdot$ \href{https://github.com/david44hello/paper_symmetric-powers-cm-joint-sato-tate/tree/v2}{GitHub v2}
+\end{itemize}}
+\footnotetext[2]{\raggedright Lean~4 source: \url{https://github.com/david44hello/paper_symmetric-powers-cm-joint-sato-tate/tree/v1/lean} (checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32). 36 of 37 checked statements are proved unconditionally (same-parity twist arithmetic in~Section~1.3, weight-tiling and reflection bookkeeping in~Section~2.2, conjugate-orbit, alternating-form, twelfth-power, and normal-order steps in~Section~3, permutation-sign steps of~Lemma~4.2 and Legendre-curve and matrix-commutator calculations in~Section~4.2, Sylow index, core, clean-block, and tower-cut steps in~Section~5, string-lift, index-congruence, parabolic-criterion, dominance, and saturation steps in~Section~6 and~Lemma~6.4, symmetric-power determinant and tempered multiset recovery in~Section~7, and class-law uniqueness, convergence, Sato--Tate moments, and sign parity in~Section~8.2), and 1 (the spherical Ramanujan power bound of~Section~7.1 for~Theorem~C) is proved from the symmetric-power bounds supplied by~Proposition~6.1, \cite{Va} Theorem~1, and~\cite{JS} Part~I Corollary~2.5, passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). Theorems~A--D, Propositions~4.1, 5.1, 6.1, and~6.3, Lemmas~2.1 and~6.2, p-adic Hodge--Tate identification, Clozel's purity relations, Tadic's unitary center bound, automorphy lifting, patching, Galois representations, and automorphic L-functions are not formalized as stated.}
+}
+\setcounter{footnote}{2}
 
 \newpage
 \setcounter{tocdepth}{1}
@@ -594,7 +604,7 @@ Here are details. The Fourier coefficient indexed by integers \(l_1,l_2\) of the
 The irreducible characters of \(\mathrm U(2)\) are \(\det^l\operatorname{tr}\operatorname{Sym}^a\) for \(l\) integral and \(a\ge0\). For their product with at least one positive degree, multiply by the class indicator. The class-character expansion and \S{}8.1 with \(\chi\) the determinant powers give logarithmic derivatives regular on the line of one. The unramified prime-power remainder converges locally uniformly for real part greater than one half by temperedness, bounded ranks and the bound on finite test traces. Finitely many omitted factors are units there at the line of one. Thus the logarithmically weighted prime series extends across the line. For natural averages apply Wiener--Ikehara to each real and imaginary part after adding a sufficiently large constant multiple of the positive prime series, using the conjugate reflected series to realize these parts analytically. Subtract the constant main term and use partial summation. Divide by the positive class density. These are exactly the zero integrals on the independent special-unitary fibres. Density of characters on the compact class spaces proves the claimed joint Sato--Tate laws. No independence of determinants or of the chosen finite extension was assumed. \qed
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini.
+This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author assumes full responsibility for the correctness of this manuscript.
 
 \begin{thebibliography}{BLGGT}
 
